@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T14:21:05.201Z",
-  "dataDate": "1月1日",
+  "updatedAt": "2027-01-02T08:57:49.994Z",
+  "dataDate": "1月2日",
   "status": "ok",
   "source": {
     "name": "官方 HQ · GetPrivateRoomKey",
@@ -18,7 +18,7 @@
         {
           "room": "每日密码门",
           "location": "主变电站右侧 · 地下管道尽头",
-          "password": "7190",
+          "password": "8190",
           "images": []
         }
       ]
@@ -31,7 +31,7 @@
         {
           "room": "每日密码门",
           "location": "地图右下角标记点附近的地下入口",
-          "password": "7752",
+          "password": "8752",
           "images": []
         }
       ]
